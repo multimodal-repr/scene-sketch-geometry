@@ -3,10 +3,10 @@
 <head>
   <meta charset="utf-8">
   <meta name="description"
-        content="Drawing Strategies During Human-Robot Symbolic Communication">
-  <meta name="keywords" content="Visual Representation, Human-Robot Interaction, Sketches, Drawing, Symbolic Communication, Social Cognition">
+        content="The Latent Geometry of Scene Sketches: Biologically-Inspired vs Vision-Language Encoders">
+  <meta name="keywords" content="Intrinsic Dimensionality, Scene Sketches, Visual Abstraction, Biologically-inspired ANNs, Vision-Language Models">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Drawing Strategies During Human-Robot Symbolic Communication</title>
+  <title>The Latent Geometry of Scene Sketches:Biologically-Inspired vs Vision-Language Encoders</title>
 
   <!-- Global site tag (gtag.js) - Google Analytics -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-PYVRSFMDRL"></script>
@@ -77,7 +77,7 @@
             <div class="publication-links">
               <!-- PDF Link. -->
               <span class="link-block">
-                <a href="https://www.researchgate.net/publication/402175464_Drawing_Strategies_during_Human-Robot_Symbolic_Communication#fullTextFileContent"
+                <a href=""
                    class="external-link button is-normal is-rounded is-dark">
                   <span class="icon">
                       <i class="fas fa-file-pdf"></i>
@@ -115,7 +115,7 @@
                 </a>
               </span>  -->  
               <!-- Dataset Zenodo Link. -->
-              <span class="link-block">
+              <!-- <span class="link-block">
                 <a href="https://doi.org/10.5281/zenodo.18443261"
                    class="external-link button is-normal is-rounded is-dark"
                    style="width: 150px; display: inline-flex; align-items: center; gap: 8px;">
@@ -124,11 +124,11 @@
                   </span>
                   <span>Dataset</span>
                 </a>
-              </span>
+              </span>-->
               
               <!-- Code Link. -->
               <span class="link-block">
-                <a href="https://github.com/giuliapusc/guessTheSketch"
+                <a href="https://github.com/multimodal-repr/scene-sketch-geometry"
                    class="external-link button is-normal is-rounded is-dark">
                   <span class="icon">
                       <i class="fab fa-github"></i>
@@ -155,9 +155,8 @@
         <h2 class="title is-3">Abstract</h2>
         <div class="content has-text-justified">
           <p>
-            We introduce a novel Human-Robot Interaction (HRI) paradigm built on sketch-based symbolic communication, to investigate the link between human visual abstraction skills and language-based organization of semantic knowledge. The design of drawings’ prompts is based on a controlled grammar with an increasing level of semantic complexity. 
-            We tested such a paradigm in an HRI experiment where humans were asked to make sketches of textual prompts and evaluate the congruence of the robot behavior with the represented semantic category, i.e. objects, actions, and interactions. 
-            Our preliminary results, suggesting that drawing strategies significantly differ based on the semantic complexity and in presence of an interaction goal, are promising towards the potential of the proposed approach to be integrated in fundamental research and clinical applications.
+            This work investigates the computational foundations of human visual abstraction by comparing biologically-inspired and off-the-shelf text-image models, in terms of their ability to extract complex semantic content from visual percepts. We use human-made sketches of full scenes as a tool to probe this process. Unlike isolated objects, scene sketches require a high-level compositional abstraction that we hypothesize is linked to language-based representations and propositional logic. We compare CORnet-S, a model that incorporates recurrent connections and biological visual priors, with CLIP, a vision-language model trained to map images and their text captions into a shared representation space. Using the FS-COCO dataset, we analyzed model activations across paired triplets of Photos (P), scene Sketches (S), and Text captions (T) in terms of their latent geometric properties. 
+            We found that while CORnet-S preserves a similar Intrinsic Dimensionality (ID) between P and S but fails in semantic alignment, CLIP achieves superior cross-domain semantic convergence, preliminarily suggesting that a multimodal training objective can affect the alignment of photos and sketches' representation spaces.
           </p>
 
           </p>
