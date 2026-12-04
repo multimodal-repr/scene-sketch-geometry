@@ -1,0 +1,13 @@
+numpy
+pandas
+dadapy
+matplotlib
+seaborn
+scikit-learn
+opencv-python
+spacy
+scikit-image
+pillow
+ftfy
+regex
+tqdm
